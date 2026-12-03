@@ -213,8 +213,8 @@
 .countdown__unit { font-size: 0.5625rem; font-weight: 700; text-transform: uppercase; color: var(--color-outline); }
 .countdown__sep { font-weight: 700; color: #fff; }
 
-.flash .product-grid { grid-template-columns: repeat(2, 1fr); }
-@media (min-width: 1024px) { .flash .product-grid { grid-template-columns: repeat(4, 1fr); } }
+.flash .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 1024px) { .flash .product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* ---------- Banner promo ---------- */
 .promo-banners { display: grid; gap: 1.5rem; }
@@ -297,8 +297,8 @@
   text-align: center;
   color: var(--color-on-surface-variant);
 }
-.catalog .product-grid { grid-template-columns: repeat(2, 1fr); }
-@media (min-width: 1100px) { .catalog .product-grid { grid-template-columns: repeat(3, 1fr); } }
+.catalog .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 1100px) { .catalog .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* ---------- Filosofi brand ---------- */
 .philosophy {
